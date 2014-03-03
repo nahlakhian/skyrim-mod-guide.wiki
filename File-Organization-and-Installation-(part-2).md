@@ -31,35 +31,43 @@ Installation Order:
 If you are doing a fresh Skyrim install, run the game once to initialize data before beginning the process.
 
  * Mod Organizer
+
         Manually download the archive into the "Skyrim Utilities/Skyrim Utilities Archives/" folder.
         Install the program into the "Skyrim Utilities" folder.
 
  * BOSS
+
         This is one of the exceptions! Download the archive into the "/Skyrim Utilities/Skyrim Utilities Archives/" folder.
         HOWEVER, install this program into your Skyrim game folder, in a subfolder called BOSS. ("/Skyrim/BOSS/")
 
  * BOSS Userlist Manager (BUM)
+
         Manually download the archive into the "/Skyrim Utilities/Skyrim Utilities Archives/" folder.
         Install the program into the "/Skyrim Utilities/" folder.
 
  * TES5Edit
+
         Manually download the archive into the "/Skyrim Utilities/Skyrim Utilities Archives/" folder.
         Install the program into the "/Skyrim Utilities/" folder.
 
  * Automation Tools for TES5Edit
+
         Manually download the archive into the "/Skyrim Utilities/Skyrim Utilities Archives/" folder.
         Place the included Edit Scripts folder in the folder with TES5Edit.exe, merging it with the existing Edit Scripts folder.
 
  * ENB Manager and Changer
+
         Manually download the archive into the "/Skyrim Utilities/Skyrim Utilities Archives/" folder.
         Create a folder within "/Skyrim Utilities/" called "ENB Manager" (so "/Skyrim Utilities/ENB Manager/")
         Extract the file ENB_Manager.jar into the "/Skyrim Utilities/ENB Manager/" folder.
         Execute the file, so it initializes the folders it needs (ENB Configs and ENB Versions)
 
  * SkyProc Unified Manager (SUM) - This is a mod, but there are additional steps to be performed after it is installed.
+
         Manually download into the "/Skyrim Mod Archives/" folder.
 
  * SKSE - This is a fun one. It's a mod, but it has a base directory component. There is a .dll and a .exe that go into the Skyrim base directory, not in data.
+
         Manually download into the "/Skyrim Mod Archives/" folder.
         Open the archive, and extract the contents of the "skse_1_07_00" folder into "/Skyrim Mod Archives/Working Directory/"
         Right click the "Data" folder.
@@ -72,6 +80,7 @@ If you are doing a fresh Skyrim install, run the game once to initialize data be
             skse_1_9_32.dll
 
  * ENBSeries
+
         Download the version that your preferred ENB preset is designed to use. I prefer to use v0.251 and only change it to an older version unless it produces errors or crashes.
         Open the archive.
         Open the Wrapper Version folder in the archive. (Wrapper is automated)
@@ -90,11 +99,13 @@ If you are doing a fresh Skyrim install, run the game once to initialize data be
             enblensmask.png (this is just a sample)
 
  * Skyrim Performance Monitor
+
         Manually download the archive into the "Skyrim Utilities/Skyrim Utilities Archives/" folder.
         Extract the contents of this folder into your Working Directory ("/Skyrim Utilities/Working Directory/").
         Install "SlimDX Runtime .NET 2.0 (January 2012).msi" You don't need to specify the directory.
         Install "Setup.msi" into the "Skyrim Utilities" folder.
 
  * Wrye Bash
+
         Manually download the archive into the "/Skyrim Utilities/Skyrim Utilities Archives/" folder.
         Install into your Skyrim game folder ("C:/Games/Skyrim/Wrye Bash")
