@@ -13,57 +13,59 @@ ENBs are a bit fluid. Not all are formatted the same in the archives you downloa
 
 I'll make up a fictional ENB for learning purposes. We'll call it SOD's Fantastic ENB. I'll make it formatted as oddly as I can, so that you can understand what to do.
 
-> * SOD's Fantastic ENB.rar
-> *     SOD's Fantastic ENB (folder)
-> *         Base ENB
-> *             ENB Files (folder)
-> *                 SweetFX (folder)
- *                 enbseries.ini
- *                 enblocal.ini
- *                 (other files like d3d9swe.dll, injector.ini, enbeffectprepass.fx, enbeffect.fx, these will be different depending on the ENB)
- *             Colors (folder)
- *                 Red (folder)
- *                 SweetFX_settings.ini
- *                 Blue (folder)
- *                 SweetFX_settings.ini
- *                 Natural (folder)
- *                 SweetFX_settings.ini
- *                 Realistic (folder)
- *                 SweetFX_settings.ini
- *         More Bleak ENB (folder)
- *             ENB Files (folder)
- *                 SweetFX (folder)
- *                 enbseries.ini
- *                 enblocal.ini
- *                 (other files like d3d9swe.dll, injector.ini, enbeffectprepass.fx, enbeffect.fx, these will be different depending on the ENB)
- *             Colors (folder)
- *                 Red (folder)
- *                 SweetFX_settings.ini
- *                 Blue
- *                 SweetFX_settings.ini
- *                 Natural
- *                 SweetFX_settings.ini
- *                 Realistic
- *                 SweetFX_settings.ini
- *         Cinematic ENB (folder)
- *             ENB Files (folder)
- *                 SweetFX (folder)
- *                 enbseries.ini
- *                 enblocal.ini
- *                 (other files like d3d9swe.dll, injector.ini, enbeffectprepass.fx, enbeffect.fx, these will be different depending on the ENB)
- *             Colors (folder)
- *                 Red (folder)
- *                 SweetFX_settings.ini
- *                 Blue (folder)
- *                 SweetFX_settings.ini
- *                 Natural (folder)
- *                 SweetFX_settings.ini
- *                 Realistic (folder)
- *                 SweetFX_settings.ini
- *         Data (folder)
- *             textures (folder)
- *             meshes (folder)
- *     readme.txt
+
+    SOD's Fantastic ENB.rar
+        SOD's Fantastic ENB (folder)
+            Base ENB
+                ENB Files (folder)
+                    SweetFX (folder)
+                    enbseries.ini
+                    enblocal.ini
+                    (other files like d3d9swe.dll, injector.ini, enbeffectprepass.fx, enbeffect.fx, these will be different depending on the ENB)
+                Colors (folder)
+                    Red (folder)
+                    SweetFX_settings.ini
+                    Blue (folder)
+                    SweetFX_settings.ini
+                    Natural (folder)
+                    SweetFX_settings.ini
+                    Realistic (folder)
+                    SweetFX_settings.ini
+            More Bleak ENB (folder)
+                ENB Files (folder)
+                    SweetFX (folder)
+                    enbseries.ini
+                    enblocal.ini
+                    (other files like d3d9swe.dll, injector.ini, enbeffectprepass.fx, enbeffect.fx, these will be different depending on the ENB)
+                Colors (folder)
+                    Red (folder)
+                    SweetFX_settings.ini
+                    Blue
+                    SweetFX_settings.ini
+                    Natural
+                    SweetFX_settings.ini
+                    Realistic
+                    SweetFX_settings.ini
+            Cinematic ENB (folder)
+                ENB Files (folder)
+                    SweetFX (folder)
+                    enbseries.ini
+                    enblocal.ini
+                    (other files like d3d9swe.dll, injector.ini, enbeffectprepass.fx, enbeffect.fx, these will be different depending on the ENB)
+                Colors (folder)
+                    Red (folder)
+                    SweetFX_settings.ini
+                    Blue (folder)
+                    SweetFX_settings.ini
+                    Natural (folder)
+                    SweetFX_settings.ini
+                    Realistic (folder)
+                    SweetFX_settings.ini
+            Data (folder)
+                textures (folder)
+                meshes (folder)
+        readme.txt
+
 
 Looks complicated, right?
 
