@@ -1,4 +1,4 @@
-Welcome to the skyrim-mod-guide wiki!!
+Welcome to the skyrim-mod-guide wiki!
 
 Huge thanks to redditor u/SoundOfDrums for compiling this up in one place.
 
